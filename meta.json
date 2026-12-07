@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "name": "obsidian-second-brain",
+  "display_name": "Obsidian 自进化第二大脑",
+  "description": "本地 Markdown 驱动的 Obsidian 第二大脑搭建、摄入、体检、复盘和验收流程。",
+  "required_binaries": [
+    {
+      "name": "powershell",
+      "reason": "运行 bootstrap、verify、automation-check 和 install 脚本"
+    }
+  ]
+}
+

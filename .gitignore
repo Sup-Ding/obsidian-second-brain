@@ -1,0 +1,33 @@
+# Personal vaults and runtime data
+第二大脑/
+第二大脑附件库/
+.workbuddy/
+.obsidian/
+.claudian/
+.claude/
+.agents/
+
+# Secrets
+.env
+.env.*
+*.token
+*.key
+*.pem
+secrets/
+
+# Build and local artifacts
+*.zip
+*.7z
+*.log
+*.tmp
+backups/
+work/
+outputs/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

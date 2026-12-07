@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("知识库 wiki")
+    - file.name != "目录 index"
+    - file.name != "日志 log"
+views:
+  - type: table
+    name: 按类型
+    groupBy:
+      property: 类型
+      direction: ASC
+    order:
+      - file.name
+      - 状态
+      - 更新
+  - type: table
+    name: 待维护
+    filters:
+      and:
+        - 状态 == "草稿"
+    order:
+      - file.name
+      - 类型
+      - 更新
+
